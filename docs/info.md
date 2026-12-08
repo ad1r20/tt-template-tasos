@@ -9,12 +9,22 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+This is a small combinational demo design, built in Wokwi, for teaching assistants to show the Tiny Tapeout flow end to end.
 
-## How to test
+Set all inputs ui[7:0] low. Expected outputs: uo[3:0] = 1111, uo[6:4] = 000, uo[7] = 1.
 
-Explain how to use your project
+Toggle each of ui[0]–ui[3] in turn. The matching output uo[0]–uo[3] should go low while its input is high.
+
+Toggle ui[4] and ui[5]. The matching outputs uo[4] and uo[5] should follow them.
+
+Try all four combinations of ui[6] and ui[7]:
+
+ui[7]	ui[6]	uo[6]	uo[7]
+0	     0	   0	   1
+0	     1	   1	   0
+1	     0	   0	   0
+1	     1	   1	   1
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+None. The demo board's DIP switches and 7-segment display are enough.
